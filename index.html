@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Firma Digitale</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Firma Digitale.css">
+</head>
+
+<body>
+
+
+    <div class="stile">
+        <h1>GENERAZIONE CHIAVI RSA</h1>
+        <div><button id="genera">genera chiavi RSA</button></div>
+        <div id="p">p = </div>
+        <div id="q">q = </div>
+        <div id="N">N = </div>
+        <div id="V">V = </div>
+        <div id="Npub">chiave pubblica (nPub , n): </div>
+        <div id="Npriv">chiave privata (nPriv , n): </div>
+    </div>
+    <div class="stile">
+        <h1>FIRMA DEL MESSAGGIO</h1>
+        <div>
+            <h2>messaggio da firmare</h2>
+            <input id="messaggio"></input>
+        </div>
+        <div><button id="Firma">Firma il messaggio</button></div>
+        <div id="messaggioOriginale">messaggio originale = </div>
+        <div id="impronta">impronta = </div>
+        <div id="firmaDigitale">firma digitale = </div>
+    </div>
+    <div class="stile">
+        <h1>VERIFICA DELLA FIRMA</h1>
+        <div>
+            <h2>messaggio ricevuto</h2>
+            <textarea id="messaggioRicevuto"></textarea>
+        </div>
+        <div>
+            <h2>firma ricevuta</h2>
+            <output id="firmaRicevuta"></output>
+        </div>
+        <div><button id="bottoneVerifica">verifica firma</button></div>
+        <div id="hashRicalcolato">hash ricalcolato = </div>
+        <div id="hashDecriptato">hash decriptato dala firma = </div>
+        <div id="firmaValida">validità = </div>
+    </div>
+
+    <script src="script firma digitale.js">
+
+    </script>
+
+
+
+</body>
+
+</html>

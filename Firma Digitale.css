@@ -1,0 +1,85 @@
+body {
+    font-family: "Consolas", "Courier New", monospace;
+    background-color: #0d1117;
+    color: #e6edf3;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    color: #00ffa2;
+    text-shadow: 0 0 10px #00ffa2;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+
+.stile {
+    background-color: #161b22;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 255, 162, 0.1);
+    padding: 30px 40px;
+    margin: 30px 0;
+    width: 80%;
+    max-width: 750px;
+    border: 1px solid rgba(0, 255, 162, 0.15);
+}
+
+
+button {
+    background: linear-gradient(90deg, #00ffa2, #00b3ff);
+    color: #0d1117;
+    border: none;
+    padding: 12px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto 20px auto;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffa2;
+}
+
+
+input,
+textarea,
+output {
+    width: 90%;
+    max-width: 500px;
+    background-color: #0d1117;
+    color: #00ffa2;
+    border: 1px solid #00ffa2;
+    border-radius: 6px;
+    padding: 10px 15px;
+    margin: 10px auto 20px auto;
+    font-family: inherit;
+}
+
+
+#p,
+#q,
+#N,
+#V,
+#Npub,
+#Npriv,
+#messaggioOriginale,
+#impronta,
+#firmaDigitale,
+#hashRicalcolato,
+#hashDecriptato,
+#firmaValida {
+    background-color: #10151b;
+    border-left: 4px solid #00ffa2;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+}
